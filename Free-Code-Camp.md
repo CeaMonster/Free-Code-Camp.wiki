@@ -15,4 +15,5 @@ _Free code camp is an open source community to help teach code through interacti
 
 [Google Search](https://www.google.com/)
 
-**Ask** - There is a large community both learning with you and experienced.  
+[Gitter](https://gitter.im/FreeCodeCamp/Help) - There is a large community both learning with you and experienced. Ask if you need help or have a question.  
+
